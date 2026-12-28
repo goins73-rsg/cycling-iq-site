@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cycling-IQ PRO: independent cycling coaching for road, gravel, mountain biking, cyclocross, and indoor cycling, with CoachG, readiness, recovery, and training history.">
+<title>Cycling-IQ PRO | Independent Cycling Coaching</title>
+<style>
+:root{--bg:#0f1720;--bg2:#15202b;--card:#1b2836;--line:#2a3a4b;--text:#e8eef3;--muted:#a9b7c4;--amber:#f2b134;--emerald:#34d399;--planned:#7dd3fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--amber)}
+a:hover{color:#ffd27a}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(15,23,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px;color:var(--text);text-decoration:none;font-size:1.15rem}
+.brand .mark{width:34px;height:34px;border-radius:50%;border:3px solid var(--amber);display:inline-block;position:relative}
+.brand .mark:after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--emerald)}
+.brand span.pro{color:var(--amber)}
+nav ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--amber)}
+.hero{padding:72px 0 56px;background:radial-gradient(900px 400px at 80% -10%,rgba(242,177,52,.18),transparent 60%),radial-gradient(700px 380px at 0% 100%,rgba(52,211,153,.14),transparent 60%),var(--bg)}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--emerald);margin-bottom:12px}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:0 0 16px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 14px}
+h3{font-size:1.15rem;margin:0 0 8px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:720px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:999px;font-weight:600;font-size:.92rem}
+.btn{display:inline-block;margin-top:28px;padding:11px 20px;border-radius:10px;background:var(--amber);color:#1a1205;font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line);margin-left:10px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.section-intro{color:var(--muted);max-width:760px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--muted);margin:0}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:6px;margin-bottom:12px}
+.tag.current{background:rgba(52,211,153,.15);color:var(--emerald);border:1px solid rgba(52,211,153,.4)}
+.tag.planned{background:rgba(125,211,252,.12);color:var(--planned);border:1px solid rgba(125,211,252,.4)}
+.planned-box{border:1px dashed rgba(125,211,252,.5);background:linear-gradient(180deg,rgba(125,211,252,.06),transparent);border-radius:16px;padding:28px}
+.planned-box ul{color:var(--muted)}
+.note{color:var(--muted);font-size:.95rem}
+footer.site{border-top:1px solid var(--line);background:var(--bg2);padding:36px 0;color:var(--muted);font-size:.92rem}
+footer .links{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+footer a{color:var(--text)}
+.draft{background:#3b2a08;color:#ffd98a;text-align:center;font-size:.85rem;font-weight:700;padding:6px 12px}
+.policy{max-width:860px}
+.policy h2{margin-top:40px;font-size:1.45rem}
+.policy h3{margin-top:22px}
+.policy p,.policy li{color:#d5dee6}
+.policy table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}
+.policy th,.policy td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+.policy th{background:var(--card)}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 22px}
+.toc ol{margin:6px 0}
+.status{font-weight:700}
+.status.impl{color:var(--emerald)}
+.status.plan{color:var(--planned)}
+@media (max-width:600px){.btn.secondary{margin-left:0;margin-top:12px}.hero{padding:48px 0 40px}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Cycling-IQ <span class="pro">PRO</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#garmin">Planned Garmin</a></li>
+        <li><a href="index.html#beta">Android Beta</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:cyclingiqpro@gmail.com">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Independent cycling coaching</span>
+      <h1>Train smarter with CoachG, your on-device cycling coach.</h1>
+      <p class="lead">Cycling-IQ PRO is a premium AI cycling coaching app for riders who want clear, personalized guidance. It brings together readiness, recovery, training history, and structured training so you can make better decisions about today's ride.</p>
+      <ul class="chips" aria-label="Supported disciplines">
+        <li>Road</li>
+        <li>Gravel</li>
+        <li>Mountain Biking</li>
+        <li>Cyclocross</li>
+        <li>Indoor Cycling</li>
+      </ul>
+      <div>
+        <a class="btn" href="#features">Explore features</a>
+        <a class="btn secondary" href="privacy.html">Read the Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Current features</h2>
+      <p class="section-intro">These features are part of the current Cycling-IQ PRO app.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>CoachG</h3>
+          <p>CoachG is the on-device coaching engine behind Cycling-IQ PRO. It uses rules-based coaching logic that runs on your phone to turn your training, recovery, and check-ins into plain-language guidance. CoachG supports your decisions. It does not replace your judgment.</p>
+        </article>
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>Personalized training</h3>
+          <p>Set your goals, riding type, available training days, and weekly hours. Cycling-IQ PRO shapes structured training blocks and daily workout guidance around your preferences and recent training.</p>
+        </article>
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>Readiness and recovery</h3>
+          <p>See a daily readiness view based on recovery inputs such as sleep, resting heart rate, and heart rate variability. You can read approved recovery data from Android Health Connect or enter check-ins yourself, including how you feel.</p>
+        </article>
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>Training history and post-ride review</h3>
+          <p>Log rides manually, review ride details, and look back over your training calendar. You can also choose to connect Strava to import your activities for display in your History.</p>
+        </article>
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>Hybrid training</h3>
+          <p>Hybrid training intelligence helps balance cycling with strength work and your recurring rides, so the whole week fits together instead of each session standing alone.</p>
+        </article>
+        <article class="card">
+          <span class="tag current">Current</span>
+          <h3>Your data, your choice</h3>
+          <p>Connecting Health Connect or Strava is optional. You choose what to share, and you can disconnect Strava from Settings. Read more in the <a href="privacy.html">Privacy Policy</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="strava-note">
+    <div class="wrap">
+      <h2>About Strava imports</h2>
+      <p class="section-intro">Strava connection is optional. Activities imported from Strava are shown in your History for your own review. They are kept separate from CoachG's coaching analysis. Cycling-IQ PRO is not affiliated with Strava.</p>
+    </div>
+  </section>
+
+  <section id="garmin">
+    <div class="wrap">
+      <div class="planned-box">
+        <span class="tag planned">Planned, subject to approval</span>
+        <h2>Garmin Connect integration</h2>
+        <p class="section-intro">A Garmin Connect integration is planned. It is <strong>not available today</strong> and depends on approval through the Garmin Connect Developer Program. If approved, the planned integration would offer read-only sync of Garmin data that you authorize:</p>
+        <ul>
+          <li><strong>Wellness metrics:</strong> sleep, resting heart rate, overnight heart rate variability, Body Battery, and stress, where available.</li>
+          <li><strong>Cycling activities:</strong> activity summaries and available FIT files, including metrics such as power, heart rate, cadence, distance, duration, and elevation.</li>
+        </ul>
+        <p class="note">The goal is to reduce manual entry and support recovery, readiness, and post-ride review. Cycling-IQ PRO is not affiliated with or endorsed by Garmin.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="beta">
+    <div class="wrap">
+      <span class="tag current">Closed Beta</span>
+      <h2>Join the Android Closed Beta</h2>
+      <p class="section-intro">CoachG is opening a small Google Play Closed Testing group for Android cyclists who want to test Cycling-IQ PRO and share honest feedback. Riders who use Strava are especially welcome—optional Strava imports appear in your History tab for display-only review and stay separate from CoachG's coaching analysis.</p>
+      <p class="note"><strong>What you need:</strong> An Android phone, a Google Play account email (so we can add you to the Play Store closed test list), and optionally a Strava account.</p>
+      <div>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfMgddGgCw1MY1fJyy1Bkwl4wgFAgJf_c3xLnQg5hfFHEG2pg/viewform" target="_blank" rel="noopener">Request Android Beta Access</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="section-intro">Questions, feedback, or privacy requests? Email <a href="mailto:cyclingiqpro@gmail.com">cyclingiqpro@gmail.com</a>.</p>
+      <p class="note">Founder and independent developer: Ronald Scott Goins</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:cyclingiqpro@gmail.com">Contact: cyclingiqpro@gmail.com</a>
+    </div>
+    <p>Cycling-IQ PRO is founded and independently developed by Ronald Scott Goins.</p>
+    <p>Cycling-IQ PRO is an independent application. It is not owned by, developed by, sponsored by, or endorsed by Garmin, Garmin Ltd., Strava, or Google. Garmin, Garmin Connect, and Body Battery are trademarks of Garmin Ltd. or its subsidiaries. Strava is a trademark of Strava, Inc. Google Play and Health Connect are trademarks of Google LLC. These names are used only to describe compatibility.</p>
+    <p>Cycling-IQ PRO provides fitness and training information only. It is not a medical device and does not provide medical advice, diagnosis, or treatment.</p>
+  </div>
+</footer>
+</body>
+</html>
